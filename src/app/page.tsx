@@ -76,7 +76,7 @@ export default function Home() {
     },
     {
       title: "Fecha 16",
-      date: "2026-12-5T13:00:00",
+      date: "2026-12-05T13:00:00",
     },
     {
       title: "Super Finales",
