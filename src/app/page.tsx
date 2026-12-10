@@ -82,6 +82,10 @@ export default function Home() {
       title: "Super Finales",
       date: "2026-12-12T13:00:00",
     },
+    {
+      title: "Torneo Apertura",
+      date: "2027-02-20T13:00:00",
+    },
   ];
 
   const isWeekend = () => {

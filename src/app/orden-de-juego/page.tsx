@@ -45,7 +45,7 @@ const page = async () => {
       <div className="absolute left-0 top-1/2 -translate-y-1/2 w-full fade-in flex flex-col items-center justify-center">
         <h1 className="text-3xl mb-1">🙈</h1>
         <span className="text-primary text-center font-semibold">
-          Por ahora no se juega nada.
+          Por el momento no hay series a disputar.
         </span>
       </div>
     );
@@ -77,7 +77,9 @@ const page = async () => {
       month: "long",
     });
 
-    return `${numeroSabado} y ${numeroDomingo} de ${mes}`;
+    const year = domingo.getFullYear();
+
+    return `${numeroSabado} y ${numeroDomingo} de ${mes} ${year}`;
   }
 
   const title = "Orden de juego " + obtenerProximoFinDeSemana();
@@ -94,7 +96,7 @@ const page = async () => {
 
   return (
     <Container>
-      <Title title={title} emoji="🗓️" />
+      <Title title={title} />
 
       <div className="w-full -mt-4">
         <Marquee text={description} />
@@ -121,9 +123,7 @@ const page = async () => {
 
                     <span className="text-primary">{item.date}</span>
 
-                    <span>
-                      {item.hour ? <span>{item.hour} hs.</span> : "—"}
-                    </span>
+                    <span>{item.hour ? <span>{item.hour}hs.</span> : "—"}</span>
                   </div>
                 </td>
 
