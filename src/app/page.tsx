@@ -15,20 +15,20 @@ export const dynamic = "force-dynamic";
 export default function Home() {
   const dates = [
     {
-      title: "Fecha 1",
-      date: "2026-08-22T13:00:00",
+      title: "Torneo Apertura",
+      date: "2027-03-20T13:00:00",
     },
     {
       title: "Fecha 2",
-      date: "2026-08-29T13:00:00",
+      date: "2027-03-27T13:00:00",
     },
     {
       title: "Fecha 3",
-      date: "2026-09-05T13:00:00",
+      date: "2027-03-27T13:00:00",
     },
     {
       title: "Fecha 4",
-      date: "2026-09-12T13:00:00",
+      date: "2027-03-20T13:00:00",
     },
     {
       title: "Fecha 5",
@@ -81,10 +81,6 @@ export default function Home() {
     {
       title: "Super Finales",
       date: "2026-12-12T13:00:00",
-    },
-    {
-      title: "Torneo Apertura",
-      date: "2027-02-20T13:00:00",
     },
   ];
 
