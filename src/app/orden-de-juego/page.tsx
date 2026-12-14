@@ -40,11 +40,11 @@ const page = async () => {
     console.error("Error obteniendo series/upcoming:", error);
   }
 
-  if (!data.length) {
+  if (!data) {
     return (
       <div className="absolute left-0 top-1/2 -translate-y-1/2 w-full fade-in flex flex-col items-center justify-center">
         <h1 className="text-3xl mb-1">🙈</h1>
-        <span className="text-primary text-center font-semibold">
+        <span className="text-primary text-center font-medium">
           Por el momento no hay series a disputar.
         </span>
       </div>
