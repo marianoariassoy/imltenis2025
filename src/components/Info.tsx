@@ -12,7 +12,7 @@ const InfoShow = ({
   const [show, setShow] = useState(false);
   return (
     <div
-      className={`flex justify-between items-start gap-x-1 px-2 py-3 lg:px-3 border rounded-xl cursor-pointer mb-1 ${color === "secondary" ? "text-secondary border-secondary" : "text-primary border-primary"}`}
+      className={`flex mt-4 justify-between items-start gap-x-2 px-2 py-3 lg:px-3 border-2 rounded-xl cursor-pointer ${color === "secondary" ? "text-secondary border-secondary" : "text-secondary border-secondary"}`}
       onClick={() => setShow(!show)}
     >
       <span>

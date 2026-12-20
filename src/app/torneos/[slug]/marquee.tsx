@@ -12,7 +12,7 @@ const MarqueeComponent = async ({
   if (!data) return null;
 
   return (
-    <div className="-mt-4 -mb-2">
+    <div className="border shadow-lg rounded-xl border-primary text-primary px-4 py-1">
       <Marquee text={data.text} />
     </div>
   );

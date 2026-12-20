@@ -101,12 +101,8 @@ const groups = async ({
 
   return (
     <section className="flex flex-col gap-y-4">
-      {data[0].tournament_description && (
-        <Info text={data[0].tournament_description} />
-      )}
-
       {data.map((item) => (
-        <div key={item.id} className="flex flex-col gap-y-6 w-full">
+        <div key={item.id} className="flex flex-col gap-y-4 w-full">
           <Title title={item.name} winners={item.winners} />
 
           <Suspense fallback={<Loader />}>
@@ -121,6 +117,10 @@ const groups = async ({
           {+item.type === 1 && <Fixture id_group={item.id} title={false} />}
         </div>
       ))}
+
+      {data[0].tournament_description && (
+        <Info text={data[0].tournament_description} />
+      )}
 
       <Labels labels={twoMatches ? labels_2 : labels} />
     </section>

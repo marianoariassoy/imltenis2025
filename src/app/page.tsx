@@ -142,9 +142,10 @@ export default function Home() {
         {!isWeekend() ? (
           <Countdown date={relevantDate} />
         ) : (
-          <Suspense fallback={<Loader />}>
-            <Ordendejuego date={relevantDate} />
-          </Suspense>
+          // <Suspense fallback={<Loader />}>
+          //   <Ordendejuego date={relevantDate} />
+          // </Suspense>
+          <Countdown date={relevantDate} />
         )}
         <Suspense fallback={<Loader />}>
           <Clubes />

@@ -41,7 +41,7 @@ const page = async ({ date }: { date: TournamentDate }) => {
     return null;
   }
 
-  if (!data.length) return null;
+  if (!data) return null;
 
   const tournamentDate = new Date(date.date);
 
