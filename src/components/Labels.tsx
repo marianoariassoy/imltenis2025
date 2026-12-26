@@ -5,7 +5,7 @@ interface Label {
 
 const Labels = ({ labels }: { labels: Label[] }) => {
   return (
-    <ul className="flex gap-x-2 justify-center text-secondary flex-wrap w-full max-w-4xl mx-auto">
+    <ul className="flex gap-x-2 justify-center text-secondary flex-wrap w-full max-w-4xl mx-auto text-sm">
       {labels
         .filter((item) => item.value)
         .map((item, index) => (

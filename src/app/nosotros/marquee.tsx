@@ -32,7 +32,7 @@ const MarqueeComponent = async () => {
     " -";
 
   return (
-    <div className="-mt-4 -mb-2">
+    <div className="-mt-4 -mb-2 text-secondary">
       <Marquee text={text} />
     </div>
   );

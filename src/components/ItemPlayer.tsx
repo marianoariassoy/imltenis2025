@@ -10,8 +10,8 @@ interface Item {
 
 const TitleRow = ({ image, title, link }: Item) => {
   return (
-    <div className="flex items-center gap-x-2">
-      <div className="w-13 h-13 rounded-full overflow-hidden bg-white/20 shadow-md">
+    <div className="flex items-center gap-x-3">
+      <div className="w-11 h-11 rounded-full overflow-hidden bg-white/20 shadow-md">
         {image ? (
           <Link href={link} className="shrink-0">
             <Image
@@ -26,7 +26,7 @@ const TitleRow = ({ image, title, link }: Item) => {
       </div>
       <Link
         href={link}
-        className="hover:text-primary pr-4 font-semibold whitespace-nowrap"
+        className="hover:text-primary pr-4 font-medium whitespace-nowrap"
       >
         {obtenerPrimerNombreYApellido(title)}
       </Link>

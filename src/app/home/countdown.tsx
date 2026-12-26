@@ -113,7 +113,8 @@ export default function Countdown({
 
   return (
     <Link
-      href="/orden-de-juego"
+      href="/presentacion"
+      // href="/orden-de-juego"
       className={`w-full px-4 mb-12 text-secondary hover:text-primary fade-in text-center ${className}`}
     >
       <h2 className="font-medium text-lg mb-1">

@@ -104,7 +104,6 @@ const groups = async ({
       {data.map((item) => (
         <div key={item.id} className="flex flex-col gap-y-4 w-full">
           <Title title={item.name} winners={item.winners} />
-
           <Suspense fallback={<Loader />}>
             <Table
               group={item}
@@ -113,16 +112,15 @@ const groups = async ({
               twoMatches={twoMatches}
             />
           </Suspense>
-
           {+item.type === 1 && <Fixture id_group={item.id} title={false} />}
         </div>
       ))}
 
+      <Labels labels={twoMatches ? labels_2 : labels} />
+
       {data[0].tournament_description && (
         <Info text={data[0].tournament_description} />
       )}
-
-      <Labels labels={twoMatches ? labels_2 : labels} />
     </section>
   );
 };

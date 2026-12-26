@@ -14,17 +14,14 @@ const FixtureMain = ({
   title: boolean;
   club_id: string;
 }) => {
+  if (data.length === 0) return null;
+
   return (
     <section className="flex flex-col gap-y-4 w-full max-w-4xl mx-auto">
       {title && (
         <h1 className="font-bold text-primary text-center">
           Próximas series ({data.length})
         </h1>
-      )}
-      {data.length === 0 && (
-        <div className="text-center text-secondary">
-          No hay series a disputar 😢
-        </div>
       )}
 
       <LabelsBulls label1="Local" label2="Visitante" />

@@ -87,7 +87,7 @@ const Jugadores = async ({
           <tbody>
             {data.map((item, index) => (
               <tr key={item.id}>
-                <td className="flex gap-x-2 items-center">
+                <td className="flex gap-x-3 items-center">
                   <span className="font-medium text-secondary">
                     {index + 1}
                   </span>

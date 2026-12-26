@@ -10,14 +10,14 @@ const Presentacion = () => {
   const data = [
     {
       title: "🤔 ¿Qué necesito para realizar la inscripción?",
-      text: `Para inscribirte, es requisito leer la información completa sobre el desarrollo del torneo y conformar un equipo con un mínimo de 8 jugadores/as en la lista de buena fe y un máximo de 20.
+      text: `Para inscribirte, es requisito leer la información completa sobre el desarrollo del torneo y conformar un equipo con un mínimo de 8 jugadores en la lista de buena fe y un máximo de 20.
 
 Además, el equipo deberá disponer de 3 canchas de tenis de la misma superficie para actuar como local. De manera excepcional, también se aceptarán clubes que cuenten con 2 canchas.`,
     },
     {
       title: "📅 Fechas",
-      text: `Inicio del torneo: <strong>22 y 23 de Agosto.</strong><br />
-Cierre de Inscripción: <strong>8 de Agosto.</strong>`,
+      text: `Inicio del torneo: <strong>20 de Marzo.</strong><br />
+Cierre de Inscripción: <strong>6 de Marzo.</strong>`,
     },
     {
       title: "🔥 ¿Cómo es el formato de juego y del torneo?",
@@ -29,7 +29,8 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
     },
     {
       title: "🚀 ¿En qué categorías puedo inscribirme?",
-      text: `👉🏻 <strong>Zona Norte/Oeste:</strong><br/> <br/>  <strong>Damas sábados de 13 a 17 hs.:</strong><br/>
+      text: `👉🏻 <strong>Zona Norte y Oeste:</strong><br/> <br/>
+      <strong>Damas sábados de 13 a 17 hs.:</strong><br/>
       Intermedia +30 (2 dobles)<br/>
       Tercera +40 (2 dobles)<br/>
       Cuarta +40 (2 dobles)<br/><br/>
@@ -54,15 +55,17 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
 
       <strong>Mixtos sábados de 13 a 17 hs.:</strong><br/>
       Mixto Libre (Caballeros y Damas nivel libre) <br/> 
-      Mixto B (Caballeros hasta Cuarta / Damas hasta Tercera) <br/> 
-      Mixto C (Caballeros hasta Quinta / Damas hasta Cuarta) <br/> <br/> 
+      Mixto B/C (Caballeros hasta Cuarta / Damas hasta Tercera) <br/> 
 
         👉🏻 <strong>Zona Sur:</strong><br/> <br/> 
-           <strong>Damas domingos o sábados de 13 a 17hs.:</strong>  <br/> 
-      Tercera/Cuarta +30 (2 dobles)  <br/> <br/> 
-                 <strong>Caballeros domingos o sábados de 13 a 17hs.:</strong>  <br/> 
-      Tercera/Cuarta +30 (2 dobles)  <br/> <br/> 
-      Mixto Libre (sábados o domingos de 13 a 17 hs.):
+           <strong>Damas sábados de 13 a 17hs.:</strong>  <br/> 
+      Damas A (2 dobles)  <br/> 
+      Damas B (2 dobles)  <br/> 
+      <br/>  <br/> 
+                  <strong>Caballeros sábados de 13 a 17hs.:</strong>  <br/> 
+      Caballeros A (2 dobles)  <br/> 
+      Caballeros B (2 dobles)  <br/> 
+      <br/>  <br/>     
       `,
     },
     {
@@ -83,7 +86,7 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
     {
       title: "🕛 ¿Qué día y horario se juega por categoría?",
       text: `Las categorías de los domingos de <strong>9 a 17 hs.</strong><br/>Las categorías de los sábados de <strong>13 a 17 hs.</strong> <br/> 
-      Categorías de Sábados y Domingos de 13 a 17 hs. <br/> 
+     
       Cada equipo puede elegir el horario cuando sea local dentro de esas franjas.`,
     },
     {
@@ -98,22 +101,19 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
       title:
         "💵 ¿Cuál es el valor y como abonar la inscripción por cada equipo?",
       text: `
-      Durante Junio <strong>$320.000.- </strong><br/>
-      Durante Julio <strong>$360.000.- </strong><br/> 
-      Durante Agosto <strong>$400.000.- </strong><br/><br/>
+      Durante Junio <strong>$400.000.- </strong><br/>
+      Durante Julio <strong>$430.000.- </strong><br/> 
+      Durante Agosto <strong>$460.000.- </strong><br/><br/>
       Podes realizar una transferencia del valor de la inscripción a la siguiente cuenta: <br/>
-      Alias: IML.TENIS <br/>
-Banco Supervielle <br/>
-Daiana Elizabeth Soto <br/>
-CTA: CA ARS 257-3229751-4 <br/>
-CBU: 0270257720032297510041 <br/>
-CUIT/CUIL: 27397070811 <br/><br/>
+      Alias: IMLTENIS.PAGOS <br/>
+Irma Arias <br/>
+CTA: CA ARS 257-3229751-4 <br/><br/>
 
       Enviar comprobante al área administrativa +54 9 11 3017-1475 `,
     },
     {
       title: "🙌🏻 ¿Cuál es el valor a abonar cada partido?",
-      text: `El costo a abonar cada jugador en conceptos de alquiler de canchas al club local será de $12 mil pesos (el costo puede variar).`,
+      text: `El costo a abonar cada jugador en conceptos de alquiler de canchas al club local será de $14 mil pesos.`,
     },
     {
       title: "😎 ¿Cómo llevo adelante la inscripción?",
@@ -128,11 +128,19 @@ CUIT/CUIL: 27397070811 <br/><br/>
       <Marquee />
 
       <div className="flex flex-col gap-y-4">
-        <Video />
+        <div className="aspect-4/5 lg:aspect-video overflow-hidden rounded-2xl">
+          <Image
+            src="/images/nosotros.png"
+            className="w-full h-full object-cover object-center"
+            width={1200}
+            height={1200}
+            alt="Portada"
+          />
+        </div>
 
         <div className="[&>strong]:text-primary [&>strong]:font-medium mb-2">
           <strong> IML Tenis </strong>es uno de los interclubes de tenis amateur
-          más importantes de la zona, con más de <strong>200 equipos</strong> y{" "}
+          más importantes de la zona, con más de <strong>250 equipos</strong> y{" "}
           <strong>20 categorías</strong> que abarcan distintos niveles de juego
           en damas, caballeros y mixtos.
           <br /> <br />
@@ -161,15 +169,7 @@ CUIT/CUIL: 27397070811 <br/><br/>
           <strong>ranking anual de clubes</strong>.
         </div>
 
-        <div className="aspect-4/5 lg:aspect-video overflow-hidden rounded-2xl">
-          <Image
-            src="/images/2026.png"
-            className="w-full h-full object-cover object-center"
-            width={1200}
-            height={1200}
-            alt="Portada"
-          />
-        </div>
+        <Video />
       </div>
 
       <div className="[&>strong]:text-primary [&>strong]:font-medium mb-2">

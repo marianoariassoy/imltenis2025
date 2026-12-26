@@ -10,7 +10,7 @@ interface Props {
 
 const TornamentsChampion = ({ data }: { data: Props }) => {
   return (
-    <div className="flex flex-col gap-y-2 items-center text-center mb-2">
+    <div className="flex flex-col gap-y-2 items-center text-center">
       <Confetti />
       <Link href={`/equipos/${data.team_champion_id}`}>
         <div className="w-18 h-18 lg:w-20 lg:h-20 overflow-hidden rounded-full hover:opacity-70 transition-opacity">
@@ -25,7 +25,7 @@ const TornamentsChampion = ({ data }: { data: Props }) => {
       </Link>
       <div>
         <h1 className="font-semibold leading-5">{data.team_champion} ⭐</h1>
-        <h2 className="text-secondary font-medium">Campeón del torneo</h2>
+        <h2 className="text-secondary font-semibold">Campeón</h2>
       </div>
     </div>
   );

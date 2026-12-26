@@ -127,13 +127,10 @@ export default function Home() {
       <div className="pt-[32vh] pb-[18vh] md:pt-[25vh] md:pb-[10vh] ">
         <div className="text-center flex flex-col opacity-0 fade-in delay-100 items-center justify-center gap-2 overflow-hidden">
           <Link
-            href="/orden-de-juego"
+            href="/presentacion"
             className="text-[3.3rem] md:text-[5.5rem] font-black leading-none tracking-tight flex flex-col transition-all cursor-pointer text-primary"
           >
-            Torneo <br /> Interclubes <br /> Clausura <br />
-            <div className="mt-2 flex justify-center">
-              <Veinteventiseis />
-            </div>
+            Torneo <br /> Interclubes <br /> Apertura <br /> 2027 <br />
           </Link>
         </div>
       </div>

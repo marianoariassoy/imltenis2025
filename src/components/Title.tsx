@@ -12,9 +12,9 @@ const Header = ({ title, subtitle, description, emoji, icon }: HeaderProps) => {
       {icon && <div className="text-3xl text-primary">{icon}</div>}
       {emoji && <div className="text-2xl">{emoji}</div>}
       <div className="text-primary">
-        <h1 className="font-bold text-lg lg:text-xl leading-5">{title}</h1>
+        <h1 className="font-bold text-lg lg:text-xl">{title}</h1>
         {subtitle && (
-          <h2 className="font-semibold text-lg lg:text-xl">{subtitle}</h2>
+          <h2 className="font-semibold text-lg text-secondary">{subtitle}</h2>
         )}
       </div>
       {description && (

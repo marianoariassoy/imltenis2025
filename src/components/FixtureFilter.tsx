@@ -24,8 +24,8 @@ const FixtureFilter = ({
   };
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-4 w-full mt-3 lg:mt-8">
-      <div className="flex items-center justify-center md:justify-start gap-x-2 l">
+    <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-4 w-full mt-4">
+      <div className="flex items-center justify-center md:justify-start gap-x-2 text-sm">
         <span className="text-secondary">
           {filter === "todas"
             ? `${seriesPlayed} de ${totalSeries} series completadas (${Math.round((seriesPlayed / totalSeries) * 100)}%)`
