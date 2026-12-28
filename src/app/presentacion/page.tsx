@@ -101,9 +101,9 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
       title:
         "💵 ¿Cuál es el valor y como abonar la inscripción por cada equipo?",
       text: `
-      Durante Junio <strong>$400.000.- </strong><br/>
-      Durante Julio <strong>$430.000.- </strong><br/> 
-      Durante Agosto <strong>$460.000.- </strong><br/><br/>
+      Durante Enero <strong>$400.000.- </strong><br/>
+      Durante Febero <strong>$450.000.- </strong><br/> 
+      Durante Marzo <strong>$490.000.- </strong><br/><br/>
       Podes realizar una transferencia del valor de la inscripción a la siguiente cuenta: <br/>
       Alias: IMLTENIS.PAGOS <br/>
 Irma Arias <br/>
