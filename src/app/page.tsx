@@ -1,14 +1,14 @@
 import { Suspense } from "react";
-import Notice from "@/components/Notice";
-import { Veinteventiseis } from "@/lib/icons";
-import Whatsapp from "@/components/WhatsApp";
+import Notice from "@/components/buttons/Notice";
+import Whatsapp from "@/components/buttons/WhatsApp";
 import Countdown from "./home/countdown";
-import AIIntroBubble from "@/components/AIIntroBubble";
-import Ordendejuego from "./home/ordendejuego";
+import AIIntroBubble from "@/components/buttons/AIIntroBubble";
+// import Ordendejuego from "./home/ordendejuego";
 import Link from "next/link";
 import Clubes from "./home/clubes";
 import Jugadores from "./home/jugadores";
 import Loader from "@/components/Loader";
+import ArcadeButton from "@/components/buttons/ArcadeButton";
 
 export const dynamic = "force-dynamic";
 
@@ -153,6 +153,7 @@ export default function Home() {
       </div>
 
       <Notice />
+      <ArcadeButton />
       <AIIntroBubble />
       <Whatsapp />
 

@@ -9,7 +9,7 @@ const Nosotros = () => {
 
       <div className="aspect-4/5 lg:aspect-video overflow-hidden rounded-2xl">
         <Image
-          src="/images/2026.png"
+          src="/images/2.png"
           className="w-full h-full object-cover object-center"
           width={1200}
           height={1200}

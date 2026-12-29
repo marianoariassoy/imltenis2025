@@ -80,89 +80,6 @@ export const tournaments = [
   },
 ];
 
-// export const categories = [
-//   {
-//     name: "Damas Intermedia +30",
-//     slug: "damas-intermedia-30-apertura-2026",
-//     id: 6,
-//   },
-//   {
-//     name: "Damas Tercera Libre",
-//     slug: "damas-tercera-libre-apertura-2026",
-//     id: 6,
-//   },
-//   {
-//     name: "Damas Tercera +40",
-//     slug: "damas-tercera-40-apertura-2026",
-//     id: 6,
-//   },
-//   {
-//     name: "Damas Cuarta Libre",
-//     slug: "damas-cuarta-libre-apertura-2026",
-//     id: 8,
-//   },
-//   {
-//     name: "Damas Cuarta +40",
-//     slug: "damas-cuarta-40-apertura-2026",
-//     id: 6,
-//   },
-//   {
-//     name: "Damas Quinta Libre",
-//     slug: "damas-quinta-libre-apertura-2026",
-//     id: 14,
-//   },
-//   {
-//     name: "Mixto Libre",
-//     slug: "mixto-libre-apertura-2026",
-//     id: 12,
-//   },
-//   {
-//     name: "Mixto B/C",
-//     slug: "mixto-bc-apertura-2026",
-//     id: 12,
-//   },
-//   {
-//     name: "Caballeros Primera Libre",
-//     slug: "caballeros-primera-libre-apertura-2026",
-//     id: 1,
-//   },
-//   {
-//     name: "Caballeros Intermedia Libre",
-//     slug: "caballeros-intermedia-libre-apertura-2026",
-//     id: 2,
-//   },
-//   {
-//     name: "Caballeros Tercera Libre",
-//     slug: "caballeros-tercera-libre-apertura-2026",
-//     id: 3,
-//   },
-//   {
-//     name: "Caballeros Cuarta Libre",
-//     slug: "caballeros-cuarta-libre-apertura-2026",
-//     id: 4,
-//   },
-//   {
-//     name: "Caballeros Cuarta +40",
-//     slug: "caballeros-cuarta-40-apertura-2026",
-//     id: 4,
-//   },
-//   {
-//     name: "Caballeros Quinta Libre",
-//     slug: "caballeros-quinta-libre-apertura-2026",
-//     id: 5,
-//   },
-//   {
-//     name: "Caballeros Quinta +40",
-//     slug: "caballeros-quinta-40-apertura-2026",
-//     id: 5,
-//   },
-//   {
-//     name: "Caballeros Sexta Libre",
-//     slug: "caballeros-sexta-libre-apertura-2026",
-//     id: 11,
-//   },
-// ];
-
 export const menu = [
   { name: "Orden de juego", url: "/orden-de-juego" },
   {
@@ -181,6 +98,6 @@ export const extra = [
   { name: "Nosotros", url: "/nosotros" },
   { name: "Registro de jugadores", url: "/bienvenido" },
   { name: "IML Weekend", url: "/weekend" },
-  { name: "Tienda", url: "/soon" },
+  // { name: "Tienda", url: "/soon" },
   { name: "Chat IML", url: "/chatiml" },
 ];

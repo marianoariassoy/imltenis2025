@@ -97,7 +97,7 @@ const Clubes = async () => {
         href="/rankings/clubes"
         className="font-medium hover:text-primary text-secondary text-center"
       >
-        Ranking de clubes (Top 10)
+        Ranking de clubes 2026 (Top 10)
       </Link>
 
       <div className="w-full overflow-x-auto mx-auto">

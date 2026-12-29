@@ -1,8 +1,8 @@
 import Item from "./Item";
-import Whatsapp from "@/components/WhatsApp";
+import Whatsapp from "@/components/buttons/WhatsApp";
 import Image from "next/image";
 import { Container } from "@/components/Container";
-import ButtonIA from "@/components/AIIntroBubble";
+import ButtonIA from "@/components/buttons/AIIntroBubble";
 import Video from "../nosotros/video";
 import Marquee from "../nosotros/marquee";
 
@@ -29,8 +29,8 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
     },
     {
       title: "🚀 ¿En qué categorías puedo inscribirme?",
-      text: `👉🏻 <strong>Zona Norte y Oeste:</strong><br/> <br/>
-      <strong>Damas sábados de 13 a 17 hs.:</strong><br/>
+      text: `<strong>Zona Norte y Oeste:</strong><br/> <br/>
+      <strong>Damas sábados de 12 a 17 hs.:</strong><br/>
       Intermedia +30 (2 dobles)<br/>
       Tercera +40 (2 dobles)<br/>
       Cuarta +40 (2 dobles)<br/><br/>
@@ -40,29 +40,28 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
       Cuarta Libre (1 single, 2 dobles)  <br/> 
       Quinta Libre (1 single, 2 dobles) <br/> <br/> 
     
-      <strong>Caballeros sábados de 13 a 17 hs.:</strong><br/>
-      Tercera +40 (2 dobles) (Nueva)<br/>
-      Cuarta +40 (2 dobles)<br/>
-      Quinta +40 (2 dobles)<br/><br/> 
+      <strong>Caballeros sábados de 12 a 17 hs.:</strong><br/>
+      Segunda +40 (2 dobles)<br/>
+      Cuarta/Quinta +40 (2 dobles)<br/> ><br/> 
       
       <strong>Caballeros domingos de 9 a 17hs.:</strong> <br/> 
       Primera Libre (1 single, 2 dobles) <br/> 
       Intermedia Libre (1 single, 2 dobles) <br/> 
-      Tercera Libre (1 single, 2 dobles) <br/> 
+      Segunda Libre (1 single, 2 dobles) <br/> 
       Cuarta Libre (1 single, 2 dobles) <br/> 
       Quinta Libre (1 single, 2 dobles) <br/> 
       Sexta Libre (1 single, 2 dobles)  <br/> <br/> 
 
-      <strong>Mixtos sábados de 13 a 17 hs.:</strong><br/>
+      <strong>Mixtos sábados de 9 a 17 hs.:</strong><br/>
       Mixto Libre (Caballeros y Damas nivel libre) <br/> 
       Mixto B/C (Caballeros hasta Cuarta / Damas hasta Tercera) <br/> 
-
-        👉🏻 <strong>Zona Sur:</strong><br/> <br/> 
-           <strong>Damas sábados de 13 a 17hs.:</strong>  <br/> 
+ <br/>  
+        <strong>Zona Sur:</strong><br/> <br/> 
+           <strong>Damas sábados de 12 a 17hs.:</strong>  <br/> 
       Damas A (2 dobles)  <br/> 
-      Damas B (2 dobles)  <br/> 
-      <br/>  <br/> 
-                  <strong>Caballeros sábados de 13 a 17hs.:</strong>  <br/> 
+      Damas B (2 dobles)  <br/>  <br/> 
+     
+                  <strong>Caballeros sábados de 12 a 17hs.:</strong>  <br/> 
       Caballeros A (2 dobles)  <br/> 
       Caballeros B (2 dobles)  <br/> 
       <br/>  <br/>     

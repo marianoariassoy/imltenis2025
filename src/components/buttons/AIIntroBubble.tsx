@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Robot } from "../lib/icons";
+import { Robot } from "@/lib/icons";
 
 export default function AIIntroBubble() {
   const [showText, setShowText] = useState(false);
@@ -35,10 +35,9 @@ export default function AIIntroBubble() {
           className="flex flex-col
           rounded-xl
           bg-background
-          shadow-lg
           px-5
           py-3
-          text-sm
+          text-sm shadow-lg
         "
         >
           <span className="text-medium">Consulta con nuestra IA 🤖</span>
@@ -53,7 +52,7 @@ export default function AIIntroBubble() {
           flex
           items-center
           justify-center
-          shadow-xl hover:scale-105 transition-all"
+          shadow-lg hover:scale-105 transition-all"
       >
         <div
           className="
