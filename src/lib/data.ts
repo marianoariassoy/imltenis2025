@@ -98,6 +98,6 @@ export const extra = [
   { name: "Nosotros", url: "/nosotros" },
   { name: "Registro de jugadores", url: "/bienvenido" },
   { name: "IML Weekend", url: "/weekend" },
-  // { name: "Tienda", url: "/soon" },
+  { name: "Tienda", url: "/soon" },
   { name: "Chat IML", url: "/chatiml" },
 ];

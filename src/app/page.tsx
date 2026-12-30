@@ -8,14 +8,14 @@ import Link from "next/link";
 import Clubes from "./home/clubes";
 import Jugadores from "./home/jugadores";
 import Loader from "@/components/Loader";
-import ArcadeButton from "@/components/buttons/ArcadeButton";
+import ThirdButton from "@/components/buttons/ThirdButton";
 
 export const dynamic = "force-dynamic";
 
 export default function Home() {
   const dates = [
     {
-      title: "Torneo Apertura",
+      title: "Fecha 1",
       date: "2027-03-20T13:00:00",
     },
     {
@@ -130,7 +130,8 @@ export default function Home() {
             href="/presentacion"
             className="text-[3.3rem] md:text-[5.5rem] font-black leading-none tracking-tight flex flex-col transition-all cursor-pointer text-primary"
           >
-            Torneo <br /> Interclubes <br /> Apertura <br /> 2027 <br />
+            Torneo <br /> Apertura <br />
+            2027 <br />
           </Link>
         </div>
       </div>
@@ -153,7 +154,7 @@ export default function Home() {
       </div>
 
       <Notice />
-      <ArcadeButton />
+      <ThirdButton />
       <AIIntroBubble />
       <Whatsapp />
 

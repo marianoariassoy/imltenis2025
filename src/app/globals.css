@@ -9,6 +9,7 @@
   --color-tertiary: #7d37ff;
   --color-foreground: #e4e3e3;
   --color-background: #222222;
+  --text-sm: 0.9375rem;
 }
 
 body {
@@ -24,10 +25,6 @@ body {
   padding-right: 1rem;
   padding-bottom: 0.5rem;
   padding-top: 0rem;
-}
-
-.text-sm {
-  font-size: 0.9rem !important;
 }
 
 .table tr td {
@@ -99,10 +96,6 @@ body {
 *:focus-visible {
   outline: none;
   box-shadow: none;
-}
-
-.text-sm {
-  font-size: 0.9rem;
 }
 
 @theme inline {

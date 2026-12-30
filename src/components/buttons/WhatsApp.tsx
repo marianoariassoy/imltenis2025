@@ -8,7 +8,7 @@ const Whatsapp = () => {
         target="_blank"
         rel="noreferrer"
         className="w-13 h-13 rounded-full 
-        text-xl transition-all items-center justify-center hover:scale-105 text-white bg-primary flex shadow-lg"
+       transition-all items-center justify-center hover:scale-105 text-white bg-primary flex"
       >
         <WhatsApp />
       </a>

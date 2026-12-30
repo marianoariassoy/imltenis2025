@@ -1,7 +1,6 @@
 "use client";
-import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Robot } from "@/lib/icons";
+import { Arcade } from "@/lib/icons";
 
 export default function AIIntroBubble() {
   const [showText, setShowText] = useState(false);
@@ -22,7 +21,7 @@ export default function AIIntroBubble() {
   }, []);
 
   return (
-    <div className="fixed bottom-24 right-4 flex items-center gap-2 z-40">
+    <div className="fixed bottom-40 right-4 flex items-center gap-2 z-40">
       <div
         className={`
           transition-all duration-700 
@@ -40,12 +39,14 @@ export default function AIIntroBubble() {
           text-sm shadow-lg
         "
         >
-          <span className="text-medium">Consulta con nuestra IA 🤖</span>
+          <span className="text-medium">¡Jugá con IML Arcade! 🎮</span>
         </div>
       </div>
 
-      <Link
-        href="/chatiml"
+      <a
+        href="https://arcade.imltenis.com.ar"
+        target="_blank"
+        rel="noreferrer"
         className="shrink-0 relative w-13 h-13
           rounded-full
           bg-background
@@ -54,16 +55,9 @@ export default function AIIntroBubble() {
           justify-center
           shadow-lg hover:scale-105 transition-all"
       >
-        <div
-          className="
-          absolute
-          inset-0
-          rounded-full"
-        />
-        <span className="text-3xl">
-          <Robot />
-        </span>
-      </Link>
+        <div className="absolute inset-0 rounded-full" />
+        <Arcade />
+      </a>
     </div>
   );
 }

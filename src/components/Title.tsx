@@ -8,13 +8,13 @@ interface HeaderProps {
 
 const Header = ({ title, subtitle, description, emoji, icon }: HeaderProps) => {
   return (
-    <header className="flex flex-col gap-1 md:gap-2 items-center justify-center text-center px-4">
+    <header className="flex flex-col items-center justify-center text-center px-4">
       {icon && <div className="text-3xl text-primary">{icon}</div>}
       {emoji && <div className="text-2xl">{emoji}</div>}
       <div className="text-primary">
-        <h1 className="font-bold text-lg lg:text-xl">{title}</h1>
+        <h1 className="font-bold text-lg md:text-xl">{title}</h1>
         {subtitle && (
-          <h2 className="font-semibold text-lg text-secondary">{subtitle}</h2>
+          <h2 className="font-medium text-lg text-secondary">{subtitle}</h2>
         )}
       </div>
       {description && (

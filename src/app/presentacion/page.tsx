@@ -1,9 +1,7 @@
 import Item from "./Item";
 import Whatsapp from "@/components/buttons/WhatsApp";
-import Image from "next/image";
 import { Container } from "@/components/Container";
-import ButtonIA from "@/components/buttons/AIIntroBubble";
-import Video from "../nosotros/video";
+// import Video from "../nosotros/video";
 import Marquee from "../nosotros/marquee";
 
 const Presentacion = () => {
@@ -42,7 +40,7 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
     
       <strong>Caballeros sábados de 12 a 17 hs.:</strong><br/>
       Segunda +40 (2 dobles)<br/>
-      Cuarta/Quinta +40 (2 dobles)<br/> ><br/> 
+      Cuarta/Quinta +40 (2 dobles)<br/> <br/> 
       
       <strong>Caballeros domingos de 9 a 17hs.:</strong> <br/> 
       Primera Libre (1 single, 2 dobles) <br/> 
@@ -128,11 +126,11 @@ CTA: CA ARS 257-3229751-4 <br/><br/>
 
       <div className="flex flex-col gap-y-4">
         <div className="aspect-4/5 lg:aspect-video overflow-hidden rounded-2xl">
-          <Image
-            src="/images/nosotros.png"
+          <img
+            src="/images/imltenis-1.webp"
             className="w-full h-full object-cover object-center"
-            width={1200}
-            height={1200}
+            width={1080}
+            height={1080}
             alt="Portada"
           />
         </div>
@@ -168,7 +166,15 @@ CTA: CA ARS 257-3229751-4 <br/><br/>
           <strong>ranking anual de clubes</strong>.
         </div>
 
-        <Video />
+        <div className="aspect-4/5 lg:aspect-video overflow-hidden rounded-2xl">
+          <img
+            src="/images/imltenis-3.webp"
+            className="w-full h-full object-cover object-center"
+            width={1080}
+            height={1080}
+            alt="Portada 2"
+          />
+        </div>
       </div>
 
       <div className="[&>strong]:text-primary [&>strong]:font-medium mb-2">
@@ -194,8 +200,16 @@ CTA: CA ARS 257-3229751-4 <br/><br/>
         <Item key={index} title={item.title} text={item.text} />
       ))}
 
+      <div className="aspect-4/5 lg:aspect-video overflow-hidden rounded-2xl">
+        <img
+          src="/images/imltenis-4.webp"
+          className="w-full h-full object-cover object-center"
+          width={1080}
+          height={1080}
+          alt="Portada 2"
+        />
+      </div>
       <Whatsapp />
-      <ButtonIA />
     </Container>
   );
 };

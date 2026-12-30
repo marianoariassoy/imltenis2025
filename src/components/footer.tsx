@@ -6,7 +6,7 @@ const Footer = () => {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="flex flex-col px-4 text-secondary my-8">
+    <footer className="flex flex-col px-4 text-secondary mb-8 mt-12">
       <div className="text-center flex flex-col">
         <span className="font-semibold">Interclubes IML Tenis</span>
         <div className="flex items-center flex-wrap justify-center gap-x-1">
@@ -28,18 +28,18 @@ const Footer = () => {
           </a>
         </div>
         <div className="flex items-center flex-wrap justify-center gap-x-2">
-          <Link href="/terminos-y-condiciones" className="hover:text-primary">
-            Terminos y Condiciones
-          </Link>
-          <span>—</span>
           <a
             href="https://arcade.imltenis.com.ar"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-primary"
           >
-            Arcade
+            IML Arcade
           </a>
+          <span>—</span>
+          <Link href="/terminos-y-condiciones" className="hover:text-primary">
+            Terminos y Condiciones
+          </Link>
           <span>—</span>
           <span>Hecho con ❤︎ en {year}</span>
         </div>

@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Container } from "@/components/Container";
 import Marquee from "./marquee";
 
@@ -8,11 +7,11 @@ const Nosotros = () => {
       <Marquee />
 
       <div className="aspect-4/5 lg:aspect-video overflow-hidden rounded-2xl">
-        <Image
-          src="/images/2.png"
+        <img
+          src="/images/imltenis-1.webp"
           className="w-full h-full object-cover object-center"
-          width={1200}
-          height={1200}
+          width={1080}
+          height={1080}
           alt="Portada"
         />
       </div>
@@ -83,6 +82,16 @@ const Nosotros = () => {
           IML Tenis, donde el tenis se vive, se siente y se convierte en
           historia.
         </p>
+      </div>
+
+      <div className="aspect-4/5 lg:aspect-video overflow-hidden rounded-2xl">
+        <img
+          src="/images/imltenis-5.webp"
+          className="w-full h-full object-cover object-center"
+          width={1080}
+          height={1080}
+          alt="Portada"
+        />
       </div>
     </Container>
   );

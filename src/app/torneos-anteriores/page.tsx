@@ -18,12 +18,15 @@ const page = async () => {
 
   return (
     <Container>
-      <Title title="Torneos Anteriores" description="Desde 2023" />
+      <Title
+        title={`Torneos Anteriores (${data.length})`}
+        subtitle="Desde 2023"
+      />
 
-      <div className="flex flex-col text-center items-center font-medium">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 font-medium mx-auto mt-4">
         {data &&
           data
-            .filter((item) => item.season !== 8)
+            .filter((item) => item.season !== 9)
             .map((item) => (
               <Link
                 key={item.id}

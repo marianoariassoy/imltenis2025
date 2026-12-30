@@ -8,7 +8,7 @@ const Notice = () => {
         href="/presentacion"
         className="w-34 h-34 border-2 border-foreground text-foreground flex flex-col items-center justify-center rounded-full text-center font-medium text-sm hover:scale-105 transition-all uppercase"
       >
-        <SpinningText>Torneo Interclubes Apertura 2027 -</SpinningText>
+        <SpinningText>Torneo Apertura 2027 - Inscripciones -</SpinningText>
       </Link>
     </div>
   );
