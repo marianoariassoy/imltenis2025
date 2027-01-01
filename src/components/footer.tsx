@@ -6,7 +6,7 @@ const Footer = () => {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="flex flex-col px-4 text-secondary mb-8 mt-12">
+    <footer className="flex flex-col px-4 text-secondary my-8">
       <div className="text-center flex flex-col">
         <span className="font-semibold">Interclubes IML Tenis</span>
         <div className="flex items-center flex-wrap justify-center gap-x-1">

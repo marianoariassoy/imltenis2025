@@ -101,7 +101,7 @@ export default function Countdown({
 
   const Item = ({ value, label }: { value: number; label: string }) => (
     <div className="flex flex-col items-center">
-      <div className="flex items-center justify-center w-10 md:w-12 text-2xl md:text-3xl font-semibold">
+      <div className="flex items-center justify-center w-10 md:w-12 text-2xl md:text-3xl font-semibold text-primary">
         {value.toString().padStart(2, "0")}
       </div>
 
@@ -118,11 +118,11 @@ export default function Countdown({
       className={`w-full px-4 mb-12 text-secondary hover:text-primary fade-in text-center ${className}`}
     >
       <h2 className="font-medium text-lg mb-1">
-        <span className="hidden md:block">
+        <span className="hidden md:block text-primary">
           {formatDateRange(targetDate, true)} — {date.title}
         </span>
 
-        <span className="md:hidden">
+        <span className="md:hidden text-primary">
           {formatDateRange(targetDate, false)} — {date.title}
         </span>
       </h2>

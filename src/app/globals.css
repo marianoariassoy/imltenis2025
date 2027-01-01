@@ -2,6 +2,17 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
+@layer base {
+  *:not(html):not(body) {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  *:not(html):not(body)::-webkit-scrollbar {
+    display: none;
+  }
+}
+
 @theme {
   --font-sans: var(--font-montserrat);
   --color-primary: #fe514e;
@@ -42,11 +53,13 @@ body {
 .fade-in {
   animation: fade-in 0.3s ease-in-out forwards;
 }
+
 .animate-in {
   opacity: 0;
   transform: scale(0.6);
   animation: animate-in 0.3s ease-in-out forwards 0.3s;
 }
+
 .opacity-full {
   opacity: 0;
   animation: opacity-in 0.3s forwards;
@@ -99,29 +112,6 @@ body {
 }
 
 @theme inline {
-  --animate-aurora: aurora 8s ease-in-out infinite alternate;
-  @keyframes aurora {
-    0% {
-      background-position: 0% 50%;
-      transform: rotate(-5deg) scale(0.9);
-    }
-    25% {
-      background-position: 50% 100%;
-      transform: rotate(5deg) scale(1.1);
-    }
-    50% {
-      background-position: 100% 50%;
-      transform: rotate(-3deg) scale(0.95);
-    }
-    75% {
-      background-position: 50% 0%;
-      transform: rotate(3deg) scale(1.05);
-    }
-    100% {
-      background-position: 0% 50%;
-      transform: rotate(-5deg) scale(0.9);
-    }
-  }
   --animate-marquee: marquee var(--duration) infinite linear;
   --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
   @keyframes marquee {
