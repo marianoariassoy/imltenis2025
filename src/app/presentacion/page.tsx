@@ -30,15 +30,16 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
       text: `<strong>Zona Norte y Oeste:</strong><br/> <br/>
       <strong>Damas sábados de 12 a 17 hs.:</strong><br/>
       Intermedia +30 (2 dobles)<br/>
-      Tercera +40 (2 dobles)<br/>
-      Cuarta +40 (2 dobles)<br/><br/>
+      Segunda +40 (ex Tercera) (2 dobles)<br/>
+      Cuarta/Quinta +40 (2 dobles)<br/><br/>
       
       <strong>Damas domingos de 9 a 17hs.:</strong>  <br/> 
-      Tercera Libre (1 single, 2 dobles)  <br/> 
+      Segunda Libre (ex Tercera) (1 single, 2 dobles)  <br/> 
       Cuarta Libre (1 single, 2 dobles)  <br/> 
       Quinta Libre (1 single, 2 dobles) <br/> <br/> 
     
       <strong>Caballeros sábados de 12 a 17 hs.:</strong><br/>
+      Intermedia +40 (2 dobles)<br/>
       Segunda +40 (2 dobles)<br/>
       Cuarta/Quinta +40 (2 dobles)<br/> <br/> 
       
@@ -46,7 +47,7 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
       Primera Libre (1 single, 2 dobles) <br/> 
       Intermedia Libre (1 single, 2 dobles) <br/> 
       Segunda Libre (1 single, 2 dobles) <br/> 
-      Cuarta Libre (1 single, 2 dobles) <br/> 
+      Tercera Libre (ex Cuarta) (1 single, 2 dobles) <br/> 
       Quinta Libre (1 single, 2 dobles) <br/> 
       Sexta Libre (1 single, 2 dobles)  <br/> <br/> 
 
@@ -55,14 +56,12 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
       Mixto B/C (Caballeros hasta Cuarta / Damas hasta Tercera) <br/> 
  <br/>  
         <strong>Zona Sur:</strong><br/> <br/> 
-           <strong>Damas sábados de 12 a 17hs.:</strong>  <br/> 
-      Damas A (2 dobles)  <br/> 
-      Damas B (2 dobles)  <br/>  <br/> 
+        <strong>Damas sábados de 12 a 17hs.:</strong>  <br/> 
+       A/B (3 dobles)  <br/>  <br/> 
      
-                  <strong>Caballeros sábados de 12 a 17hs.:</strong>  <br/> 
-      Caballeros A (2 dobles)  <br/> 
-      Caballeros B (2 dobles)  <br/> 
-      <br/>  <br/>     
+      <strong>Caballeros sábados de 12 a 17hs.:</strong>  <br/> 
+      A/B (3 dobles)  
+      
       `,
     },
     {
@@ -82,7 +81,7 @@ Todos los resultados y el reglamento general pueden consultarse en este sitio we
     },
     {
       title: "🕛 ¿Qué día y horario se juega por categoría?",
-      text: `Las categorías de los domingos de <strong>9 a 17 hs.</strong><br/>Las categorías de los sábados de <strong>13 a 17 hs.</strong> <br/> 
+      text: `Las categorías de los domingos de <strong>9 a 17 hs.</strong><br/>Las categorías de los sábados de <strong>12 a 17 hs.</strong> <br/> 
      
       Cada equipo puede elegir el horario cuando sea local dentro de esas franjas.`,
     },
